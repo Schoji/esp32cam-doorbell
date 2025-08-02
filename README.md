@@ -69,9 +69,9 @@ The enclosure is designed with a **hinged cover for the battery compartment**. T
 
 ### Gallery
 
-[Showcase](/Images/Showcase1.jpeg)
-[Showcase1](/Images/Showcase.jpeg)
-[Showcase2](/Images/Showcase3.jpeg)
-[Inside](/Images/Inside.jpeg)
-[Inside1](/Images/Inside1.jpg)
-[Result](/Images/Result.png)
+![Showcase](/Images/Showcase1.jpeg)
+![Showcase1](/Images/Showcase.jpeg)
+![Showcase2](/Images/Showcase3.jpeg)
+![Inside](/Images/Inside.jpeg)
+![Inside1](/Images/Inside1.jpg)
+![Result](/Images/Result.png)

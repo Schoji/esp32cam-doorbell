@@ -88,8 +88,8 @@ This folder contains all 3D-printable case parts designed for an ESP32-CAM based
 
 ## 🛠 Assembly pictures
 
-[pic1](/Images/Assembled_render.png)
-[pic2](/Images/Assembled_render1.png)
-[pic3](/Images/Assembled_render2.png)
-[pic4](/Images/Assembled_render3.png)
+![pic1](/Images/Assembled_render.png)
+![pic2](/Images/Assembled_render1.png)
+![pic3](/Images/Assembled_render2.png)
+![pic4](/Images/Assembled_render3.png)
 Happy printing! 🧪
